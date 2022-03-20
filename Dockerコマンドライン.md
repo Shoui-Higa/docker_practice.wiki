@@ -8,5 +8,11 @@
 > #### ex
 > `$ docker container ru -it --rm test_imege`
 
+### docker run オプション
+>マウント  
+>`-v local path:docker path`  
+>コンテナに拡張権限を付与する  
+>`-privileged `
+
 ### Imageの確認
 >`$ docker image ls`
